@@ -1040,6 +1040,7 @@ Every source here is checked: it publishes dates, full text and images that can 
 ## Tools
 
 - [telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — free Telegram channel autoposter on GitHub Actions (no server needed).
+- [discord-slack-news-bot](https://github.com/Gnevilkoko/discord-slack-news-bot) — the same for Discord and Slack via webhook.
 - [CIS news today](https://gnevilkoko.github.io/cis-news-today/) — hourly top headlines for 15 countries with free per-country RSS/JSON and an embeddable website widget.
 - [gazetka-news-api](https://github.com/Gnevilkoko/gazetka-news-api) — MCP server, curl/Python/Node examples, n8n workflows.
 
