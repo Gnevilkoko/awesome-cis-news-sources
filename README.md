@@ -1041,6 +1041,7 @@ Every source here is checked: it publishes dates, full text and images that can 
 
 - [telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — free Telegram channel autoposter on GitHub Actions (no server needed).
 - [discord-slack-news-bot](https://github.com/Gnevilkoko/discord-slack-news-bot) — the same for Discord and Slack via webhook.
+- [gazetka-python](https://github.com/Gnevilkoko/gazetka-python) — zero-dependency Python client and `gazetka` CLI for the news API.
 - [n8n-news-workflow](https://github.com/Gnevilkoko/n8n-news-workflow) — import-ready n8n workflow: CIS news to Telegram/Slack.
 - [home-assistant-local-news](https://github.com/Gnevilkoko/home-assistant-local-news) — Home Assistant: city news sensor, dashboard card, TTS morning briefing.
 - [wordpress-cis-news-widget](https://github.com/Gnevilkoko/wordpress-cis-news-widget) — WordPress shortcode plugin: news for 15 countries and 29 Russian regions.
