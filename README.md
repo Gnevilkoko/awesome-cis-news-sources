@@ -1041,6 +1041,9 @@ Every source here is checked: it publishes dates, full text and images that can 
 
 - [telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — free Telegram channel autoposter on GitHub Actions (no server needed).
 - [discord-slack-news-bot](https://github.com/Gnevilkoko/discord-slack-news-bot) — the same for Discord and Slack via webhook.
+- [n8n-news-workflow](https://github.com/Gnevilkoko/n8n-news-workflow) — import-ready n8n workflow: CIS news to Telegram/Slack.
+- [news-monitoring-google-sheets](https://github.com/Gnevilkoko/news-monitoring-google-sheets) — media monitoring in Google Sheets via Apps Script.
+- [cis-news-api-examples](https://github.com/Gnevilkoko/cis-news-api-examples) — Python, Node.js and curl snippets.
 - [CIS news today](https://gnevilkoko.github.io/cis-news-today/) — hourly top headlines for 15 countries with free per-country RSS/JSON and an embeddable website widget.
 - [gazetka-news-api](https://github.com/Gnevilkoko/gazetka-news-api) — MCP server, curl/Python/Node examples, n8n workflows.
 
