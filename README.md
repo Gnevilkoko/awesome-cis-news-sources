@@ -1037,6 +1037,11 @@ Every source here is checked: it publishes dates, full text and images that can 
 | [cleveland.com](https://www.cleveland.com) | Cleveland.com | en | [RSS](https://www.cleveland.com/arc/outboundfeeds/rss/?outputType=xml) |
 | [al.com](https://www.al.com) | AL.com | en | [RSS](https://www.al.com/arc/outboundfeeds/rss/?outputType=xml) |
 
+## Tools
+
+- [telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — free Telegram channel autoposter on GitHub Actions (no server needed).
+- [gazetka-news-api](https://github.com/Gnevilkoko/gazetka-news-api) — MCP server, curl/Python/Node examples, n8n workflows.
+
 ## Contributing
 
 Know a good regional outlet with RSS? Open an issue or PR with the URL and the feed.
