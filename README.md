@@ -1044,6 +1044,7 @@ Every source here is checked: it publishes dates, full text and images that can 
 - [n8n-news-workflow](https://github.com/Gnevilkoko/n8n-news-workflow) — import-ready n8n workflow: CIS news to Telegram/Slack.
 - [home-assistant-local-news](https://github.com/Gnevilkoko/home-assistant-local-news) — Home Assistant: city news sensor, dashboard card, TTS morning briefing.
 - [wordpress-cis-news-widget](https://github.com/Gnevilkoko/wordpress-cis-news-widget) — WordPress shortcode plugin: news for 15 countries and 29 Russian regions.
+- [cis-news-headlines-dataset](https://github.com/Gnevilkoko/cis-news-headlines-dataset) — Daily CSV dataset: top 100 deduplicated headlines per country with topic, region and importance (NLP, OSINT).
 - [Regional RSS feeds](https://gnevilkoko.github.io/cis-news-today/regions.html) — free hourly RSS for Moscow, St. Petersburg, Novosibirsk, Kazan and 25 more regions.
 - [news-monitoring-google-sheets](https://github.com/Gnevilkoko/news-monitoring-google-sheets) — media monitoring in Google Sheets via Apps Script.
 - [cis-news-api-examples](https://github.com/Gnevilkoko/cis-news-api-examples) — Python, Node.js and curl snippets.
